@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Plant Dr AI — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1a1a1a; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e8e8e8; background: #121212; } }
+  h1 { font-size: 1.9rem; letter-spacing: -0.5px; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.4rem; letter-spacing: -0.2px; }
+  .updated { opacity: .65; font-size: .9rem; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: left; padding: .55rem .6rem; border-bottom: 1px solid rgba(128,128,128,.3); vertical-align: top; }
+  code { font-size: .9em; background: rgba(128,128,128,.15); padding: .1em .35em; border-radius: 3px; }
+  .callout { border-left: 3px solid #f0a020; padding: .1rem 0 .1rem 1rem; margin: 1.25rem 0; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid rgba(128,128,128,.3); font-size: .9rem; opacity: .75; }
+</style>
+</head>
+<body>
+
+<h1>Plant Dr AI — Privacy Policy</h1>
+<p class="updated">Last updated: 11 August 2026</p>
+
+<p>
+  Plant Dr AI diagnoses plants from photographs and tracks whether they recover over
+  time. This policy explains exactly what the app collects, where it goes, and what you
+  can do about it. It describes the app's real behaviour rather than covering every
+  hypothetical.
+</p>
+
+<h2>What the app collects</h2>
+
+<table>
+  <tr><th>Data</th><th>Why</th><th>Where it is stored</th></tr>
+  <tr>
+    <td><strong>Plant photographs</strong></td>
+    <td>To produce a diagnosis, and to show you the photo alongside past checkups</td>
+    <td>Our server (US), and sent to Google for analysis</td>
+  </tr>
+  <tr>
+    <td><strong>Diagnosis history</strong> — species, health score, issues found, care plans, any note you add</td>
+    <td>To track a plant's recovery across visits</td>
+    <td>Our server (US)</td>
+  </tr>
+  <tr>
+    <td><strong>Account details</strong> — email address, display name if you give one</td>
+    <td>To keep your plants attached to you across devices</td>
+    <td>Our server (US)</td>
+  </tr>
+  <tr>
+    <td><strong>A device identifier we generate</strong></td>
+    <td>So the app works before you create an account</td>
+    <td>On your device and our server</td>
+  </tr>
+  <tr>
+    <td><strong>Usage counts</strong> — when a diagnosis ran, how much processing it used</td>
+    <td>To enforce the daily checkup limit and control cost</td>
+    <td>Our server (US)</td>
+  </tr>
+  <tr>
+    <td><strong>Advertising identifiers</strong></td>
+    <td>Only if you allow tracking, to make ads more relevant</td>
+    <td>Google AdMob</td>
+  </tr>
+</table>
+
+<p>
+  Passwords are never stored. When you set one it is put through a one-way hash
+  (bcrypt), which cannot be reversed back into your password.
+</p>
+
+<h2>Your photographs</h2>
+
+<p>
+  When you photograph a plant, the image is sent to our server and then to
+  <strong>Google's Gemini API</strong>, which produces the diagnosis. We keep the photo so
+  the checkup history is useful later. We do not use your photographs to train any model
+  of our own, and we never publish them or show them to other users.
+</p>
+
+<div class="callout">
+  <p>
+    <strong>Please be aware:</strong> the app currently uses Google's free Gemini API tier.
+    Google states that content submitted on the free tier may be used to improve Google's
+    products, and may be reviewed by humans. Photographs of plants often include homes,
+    gardens, and other people in the background. If that matters to you, avoid capturing
+    anything you would not want reviewed.
+  </p>
+</div>
+
+<h2>Using the app without an account</h2>
+
+<p>
+  You can use Plant Dr AI without signing up. On first launch the app creates a random
+  identifier for your device and an account tied only to that identifier — no email, no
+  name, nothing that identifies you personally.
+</p>
+<p>
+  If you sign in later, that account is upgraded in place so your existing plants carry
+  over. If you delete and reinstall the app, the identifier is lost and the previous
+  history is no longer reachable.
+</p>
+
+<h2>Signing in</h2>
+
+<p>
+  You can create an account with an email and password, or use <strong>Sign in with
+  Apple</strong> or <strong>Sign in with Google</strong>. With those, we receive only your
+  identifier, email address, and name where provided. We never receive your password for
+  those accounts. If you use Apple's Hide My Email, we only ever see the relay address.
+</p>
+
+<h2>Advertising</h2>
+
+<p>
+  When you reach your daily checkup limit, the app offers an optional video advert in
+  exchange for one extra checkup. Adverts are served by <strong>Google AdMob</strong>.
+  Watching one is entirely optional and nothing else in the app is gated behind adverts.
+</p>
+<p>
+  On iOS, we ask permission before allowing tracking across other companies' apps and
+  websites. <strong>Declining changes nothing about how the app works</strong> — you simply
+  get less relevant adverts. Google's handling of advertising data is covered by the
+  <a href="https://policies.google.com/technologies/partner-sites">Google Privacy Policy</a>.
+</p>
+
+<h2>Who else sees your data</h2>
+
+<table>
+  <tr><th>Service</th><th>What it receives</th></tr>
+  <tr><td>Google Gemini API</td><td>Your plant photographs and any note you add, to produce the diagnosis</td></tr>
+  <tr><td>Google AdMob</td><td>Advertising identifiers and ad interactions</td></tr>
+  <tr><td>Railway (hosting)</td><td>Hosts our servers and database in the United States</td></tr>
+  <tr><td>Apple / Google</td><td>Only if you choose to sign in with them</td></tr>
+</table>
+
+<p>
+  <strong>We do not sell your data, and we do not share it for advertising beyond the
+  above.</strong> There is no analytics or tracking software in the app beyond what AdMob
+  requires.
+</p>
+
+<h2>How long we keep it</h2>
+
+<p>
+  Plants and diagnoses are kept until you delete them, so recovery tracking works over
+  months. You can delete an individual checkup or an entire plant, including its photos,
+  from inside the app at any time. Deleting a plant deletes its photographs from our
+  server.
+</p>
+<p>
+  Records of how many diagnoses were run are kept separately, without photographs, so the
+  daily limits cannot be bypassed by deleting history. Those records are also removed when
+  you delete your account.
+</p>
+
+<h2>Your choices</h2>
+
+<ul>
+  <li><strong>Delete individual data</strong> — remove any checkup or plant in the app.</li>
+  <li><strong>Delete your entire account</strong> — go to <em>Settings → Delete my account
+      and all data</em> in the app. This immediately and permanently removes your account,
+      every plant, every checkup, all photographs, and your usage records from our servers.
+      It cannot be undone, and we keep nothing behind.</li>
+  <li><strong>Adverts</strong> — decline tracking when asked, or change it later under
+      iOS Settings → Privacy &amp; Security → Tracking.</li>
+  <li><strong>Access a copy of your data</strong> — email us and we will send it.</li>
+</ul>
+
+<p>
+  Depending on where you live you may have additional rights over your personal data,
+  including access, correction, deletion, and objecting to processing. Contact us and we
+  will honour them.
+</p>
+
+<h2>Children</h2>
+
+<p>
+  Plant Dr AI is not directed at children under 13, and we do not knowingly collect data
+  from them. If you believe a child has provided us data, contact us and we will delete it.
+</p>
+
+<h2>Security</h2>
+
+<p>
+  Traffic between the app and our servers is encrypted in transit (HTTPS). Passwords are
+  hashed and never stored in readable form. No system is perfectly secure, and we cannot
+  guarantee absolute security.
+</p>
+
+<h2>Diagnoses are guidance, not expert advice</h2>
+
+<p>
+  Diagnoses are generated by an AI model and can be wrong. Do not rely on them for
+  decisions about edible crops, or where a mistake would be costly. Check with a qualified
+  horticulturist or agronomist before treating plants you intend to eat.
+</p>
+
+<h2>Changes</h2>
+
+<p>
+  If this policy changes materially we will update the date at the top and, where the
+  change is significant, tell you in the app.
+</p>
+
+<h2>Contact</h2>
+
+<p>
+  Questions, deletion requests, or data requests:
+  <a href="mailto:sudhir.ks@gmail.com">sudhir.ks@gmail.com</a>
+</p>
+
+<footer>
+  Plant Dr AI is an independent app. This policy describes the app's actual behaviour as
+  of the date above. It is not legal advice and has not been reviewed by a lawyer.
+</footer>
+
+</body>
+</html>
